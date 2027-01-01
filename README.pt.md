@@ -28,6 +28,7 @@ Tudo é feito por um **overlay de `init_boot` do Magisk**: sem recompilar kernel
 
 ## Documentação
 
+- [Arquitetura](docs/ARCHITECTURE.md) — diagramas do fluxo de boot e das camadas de criptografia.
 - [Passo a passo](docs/PASSO-A-PASSO.md) — refazer tudo do zero (itens específicos do aparelho marcados).
 - [Build](docs/BUILD.md) — como o `cryptsetup` e o `luksui` estáticos são compilados.
 

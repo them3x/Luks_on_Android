@@ -28,6 +28,7 @@ Everything is done from a **Magisk `init_boot` overlay**: no kernel recompilatio
 
 ## Documentation
 
+- [Architecture](docs/ARCHITECTURE.md) — boot flow and the encryption-layer diagrams.
 - [Step-by-step](docs/STEP-BY-STEP.md) — reproduce the whole thing from scratch (device-specific items flagged).
 - [Build](docs/BUILD.md) — how the static `cryptsetup` and `luksui` are compiled.
 
