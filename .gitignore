@@ -1,0 +1,12 @@
+# build artifacts / binaries — source only in this repo
+*.o
+*.a
+*.img
+*.bin
+bin/
+build/
+# device dumps / personal — never commit
+backup*/
+recovery-kit/
+*.pbm
+*.ppm

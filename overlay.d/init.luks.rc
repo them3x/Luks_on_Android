@@ -1,0 +1,7 @@
+# luks-fde overlay.d — hook de produção (marcador-gated, fail-closed)
+# bind do fstab ANTES do vold; prompt+open ANTES do mount_all --late.
+on init
+    exec u:r:magisk:s0 root root -- ${MAGISKTMP}/luks-boot.sh bind
+
+on post-fs
+    exec u:r:magisk:s0 root root -- ${MAGISKTMP}/luks-boot.sh prompt
