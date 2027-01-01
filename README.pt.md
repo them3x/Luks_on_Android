@@ -45,6 +45,10 @@ Isto é **específico do aparelho por natureza**. Nomes de partição, painel e 
 - **Desative o OTA.** Uma atualização do sistema regrava `init_boot`/`vbmeta` e te tranca pra fora do volume LUKS.
 - A senha **nunca é guardada** em lugar nenhum. Se esquecer, os dados se perdem — não há backdoor.
 
-## Licença / aviso
+## Licença
+
+Sob a **GNU General Public License v3.0** — veja [LICENSE](LICENSE).
+
+## Aviso
 
 Para pesquisa e uso pessoal. Gravar imagens de boot e cifrar um aparelho em uso pode brickar ou destruir dados. Você faz isso por sua conta e risco.
