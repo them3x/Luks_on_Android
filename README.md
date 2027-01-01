@@ -11,6 +11,10 @@ Encrypts a **stock Android** device's `/data` and `/cache` with **LUKS2** (AES-2
 
 Everything is done from a **Magisk `init_boot` overlay**: no kernel recompilation, and no changes to `vbmeta`, `dm-verity`, `super`, or the boot chain. The LUKS containers replace Android's `dm-default-key` metadata encryption and sit *underneath* FBE, so the TEE-bound per-file keys are preserved.
 
+<div align="center">
+  <a href="docs/ARCHITECTURE.md"><img src="docs/architecture.png" alt="Architecture: boot flow and encryption layers" width="840"></a>
+</div>
+
 ## Features
 
 - **Self-contained boot UI (`luksui`)** — a full QWERTY keyboard rendered via DRM page-flip, with multitouch input read straight from evdev. No compositor, no framebuffer console, no recovery.

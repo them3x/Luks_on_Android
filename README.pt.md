@@ -11,6 +11,10 @@ Cifra o `/data` e o `/cache` de um Android **de fábrica** com **LUKS2** (AES-25
 
 Tudo é feito por um **overlay de `init_boot` do Magisk**: sem recompilar kernel, e sem mexer em `vbmeta`, `dm-verity`, `super` ou na cadeia de boot. Os containers LUKS substituem a criptografia de metadados `dm-default-key` do Android e ficam *embaixo* do FBE, então as chaves por-arquivo amarradas ao TEE são preservadas.
 
+<div align="center">
+  <a href="docs/ARCHITECTURE.md"><img src="docs/architecture.png" alt="Arquitetura: fluxo de boot e camadas de criptografia" width="840"></a>
+</div>
+
 ## Recursos
 
 - **UI de boot própria (`luksui`)** — teclado QWERTY completo renderizado via DRM page-flip, com multitouch lido direto do evdev. Sem compositor, sem console de framebuffer, sem recovery.
