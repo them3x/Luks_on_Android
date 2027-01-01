@@ -45,10 +45,6 @@ This is **device-specific by nature**. Partition names, panel & DRM topology, to
 - **Disable OTA.** A system update will re-flash `init_boot`/`vbmeta` and lock you out of the LUKS volume.
 - The passphrase is **never stored** anywhere. If you forget it, the data is gone — there is no backdoor.
 
-## Prior art
-
-No public how-to existed for this on stock Android (10+). The closest building blocks are separate: Linux phones (postmarketOS `osk-sdl` / `unl0kr`) do on-screen LUKS unlock but aren't Android; `LUKS-Android`/Nyx handles external storage only; `dm-default-key` is not upstreamed.
-
 ## License / disclaimer
 
 For research and personal use. Flashing boot images and encrypting a live device can brick it or destroy data. You do this at your own risk.
