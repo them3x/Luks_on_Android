@@ -1,0 +1,4 @@
+allow blackbox_file blackbox_file filesystem associate
+allow magisk blackbox_file dir mounton
+allow magisk blackbox_file dir { relabelto relabelfrom }
+allow magisk system_data_file dir relabelfrom

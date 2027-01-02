@@ -1,0 +1,6 @@
+id=noblackboxlog
+name=No Blackbox Plaintext Logs
+version=1.0
+versionCode=1
+author=research
+description=Desliga ylog/uniStabService/uniview, que gravam log em texto claro na particao blackbox (fora do LUKS). Mantem cplog/slogmodem (gravam em /data=LUKS).
